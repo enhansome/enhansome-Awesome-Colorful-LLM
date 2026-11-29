@@ -21,7 +21,7 @@
                 "open_issues": 121,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
-                "stars": 18098,
+                "stars": 18096,
                 "topics": [
                   "chain-of-thought",
                   "in-context-learning",
@@ -89,7 +89,7 @@
                 "open_issues": 24,
                 "owner": "cmhungsteve",
                 "repo": "Awesome-Transformer-Attention",
-                "stars": 5046,
+                "stars": 5047,
                 "topics": [
                   "attention-mechanism",
                   "attention-mechanisms",
@@ -483,7 +483,7 @@
                 "open_issues": 32,
                 "owner": "diff-usion",
                 "repo": "Awesome-Diffusion-Models",
-                "stars": 12386,
+                "stars": 12385,
                 "topics": [
                   "artificial-intelligence",
                   "diffusion-models",
@@ -750,10 +750,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-25T08:58:37Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "MrNeRF",
                 "repo": "awesome-3D-gaussian-splatting",
-                "stars": 9020,
+                "stars": 9021,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -801,7 +801,7 @@
                 "open_issues": 0,
                 "owner": "bertjiazheng",
                 "repo": "awesome-scene-understanding",
-                "stars": 824,
+                "stars": 823,
                 "topics": [
                   "3d-scene",
                   "awesome",
@@ -1006,7 +1006,7 @@
             "open_issues": 36,
             "owner": "WooooDyy",
             "repo": "LLM-Agent-Paper-List",
-            "stars": 8267,
+            "stars": 8268,
             "topics": [
               "agent",
               "large-language-models",
@@ -1030,10 +1030,10 @@
             "language": "Shell",
             "license": "CC0-1.0",
             "last_commit": "2026-11-16T01:49:23Z",
-            "open_issues": 543,
+            "open_issues": 548,
             "owner": "tensorchord",
             "repo": "Awesome-LLMOps",
-            "stars": 5984,
+            "stars": 5983,
             "topics": [
               "ai-development-tools",
               "awesome-list",
@@ -1095,7 +1095,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-04-30T03:42:08Z",
-            "open_issues": 73,
+            "open_issues": 72,
             "owner": "hyp1231",
             "repo": "awesome-llm-powered-agent",
             "stars": 2259,
@@ -1332,7 +1332,7 @@
             "open_issues": 11,
             "owner": "ahundt",
             "repo": "awesome-robotics",
-            "stars": 1532,
+            "stars": 1533,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1424,7 +1424,7 @@
             "id": 246048203,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-20T08:01:01Z",
+            "last_commit": "2026-11-29T02:13:40Z",
             "open_issues": 1,
             "owner": "zhenyingfang",
             "repo": "Awesome-Temporal-Action-Detection-Temporal-Action-Proposal-Generation",
@@ -1634,7 +1634,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:54:54.253Z",
+    "last_updated": "2026-11-29T03:54:27.155Z",
     "original_repository_info": {
       "archived": false,
       "description": "Recent advancements propelled by large language models (LLMs), encompassing an array of domains including Vision, Audio, Agent, Robotics, Fundamental Sciences such as Mathematics, and Ominous.",
