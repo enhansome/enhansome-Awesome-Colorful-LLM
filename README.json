@@ -18,10 +18,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-29T06:10:45Z",
-                "open_issues": 121,
+                "open_issues": 122,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
-                "stars": 18097,
+                "stars": 18098,
                 "topics": [
                   "chain-of-thought",
                   "in-context-learning",
@@ -56,7 +56,7 @@
                 "open_issues": 15,
                 "owner": "pliang279",
                 "repo": "awesome-multimodal-ml",
-                "stars": 6960,
+                "stars": 6959,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -159,7 +159,7 @@
                 "open_issues": 2,
                 "owner": "Eurus-Holmes",
                 "repo": "Awesome-Multimodal-Research",
-                "stars": 1408,
+                "stars": 1409,
                 "topics": [
                   "awesome",
                   "multimodal",
@@ -285,7 +285,7 @@
                 "open_issues": 1,
                 "owner": "sangminwoo",
                 "repo": "awesome-vision-and-language",
-                "stars": 569,
+                "stars": 570,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -357,7 +357,7 @@
                 "id": 800889299,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2025-04-29T12:54:36Z",
+                "last_commit": "2026-12-01T03:33:10Z",
                 "open_issues": 0,
                 "owner": "swordlidev",
                 "repo": "Efficient-Multimodal-LLMs-Survey",
@@ -483,7 +483,7 @@
                 "open_issues": 32,
                 "owner": "diff-usion",
                 "repo": "Awesome-Diffusion-Models",
-                "stars": 12385,
+                "stars": 12386,
                 "topics": [
                   "artificial-intelligence",
                   "diffusion-models",
@@ -626,7 +626,7 @@
                 "open_issues": 8,
                 "owner": "xiaobai1217",
                 "repo": "Awesome-Video-Datasets",
-                "stars": 1670,
+                "stars": 1671,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:09.164Z"
@@ -647,7 +647,7 @@
                 "open_issues": 7,
                 "owner": "yoloytang",
                 "repo": "Awesome-LLMs-for-Video-Understanding",
-                "stars": 3310,
+                "stars": 3307,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:09.164Z"
@@ -664,11 +664,11 @@
                 "id": 853227707,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-13T10:57:00Z",
+                "last_commit": "2026-12-01T07:40:45Z",
                 "open_issues": 1,
                 "owner": "daixiangzi",
                 "repo": "Awesome-Token-Compress",
-                "stars": 966,
+                "stars": 967,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:03:09.164Z"
@@ -722,7 +722,7 @@
                 "open_issues": 117,
                 "owner": "ali-vilab",
                 "repo": "VGen",
-                "stars": 3150,
+                "stars": 3149,
                 "topics": [
                   "diffusion-models",
                   "video-synthesis"
@@ -749,7 +749,7 @@
                 "id": 705222810,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T08:58:37Z",
+                "last_commit": "2026-11-30T15:47:55Z",
                 "open_issues": 11,
                 "owner": "MrNeRF",
                 "repo": "awesome-3D-gaussian-splatting",
@@ -1030,10 +1030,10 @@
             "language": "Shell",
             "license": "CC0-1.0",
             "last_commit": "2026-11-16T01:49:23Z",
-            "open_issues": 562,
+            "open_issues": 573,
             "owner": "tensorchord",
             "repo": "Awesome-LLMOps",
-            "stars": 5984,
+            "stars": 5985,
             "topics": [
               "ai-development-tools",
               "awesome-list",
@@ -1055,11 +1055,11 @@
             "id": 642759375,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-17T01:37:30Z",
+            "last_commit": "2026-12-01T02:11:54Z",
             "open_issues": 0,
             "owner": "zjunlp",
             "repo": "LLMAgentPapers",
-            "stars": 3150,
+            "stars": 3151,
             "topics": [
               "agent",
               "agents",
@@ -1231,7 +1231,7 @@
             "open_issues": 0,
             "owner": "Timothyxxx",
             "repo": "WorldModelPapers",
-            "stars": 220,
+            "stars": 221,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:09.164Z"
@@ -1283,7 +1283,7 @@
             "open_issues": 15,
             "owner": "GT-RIPL",
             "repo": "Awesome-LLM-Robotics",
-            "stars": 4506,
+            "stars": 4507,
             "topics": []
           },
           "first_seen": "2026-08-28T07:03:09.164Z"
@@ -1477,7 +1477,7 @@
             "open_issues": 9,
             "owner": "HCPLab-SYSU",
             "repo": "Embodied_AI_Paper_List",
-            "stars": 2196,
+            "stars": 2195,
             "topics": [
               "agent",
               "causality",
@@ -1537,7 +1537,7 @@
             "open_issues": 7,
             "owner": "haoranD",
             "repo": "Awesome-Embodied-AI",
-            "stars": 540,
+            "stars": 541,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1634,7 +1634,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:28:05.102Z",
+    "last_updated": "2026-12-01T12:06:58.070Z",
     "original_repository_info": {
       "archived": false,
       "description": "Recent advancements propelled by large language models (LLMs), encompassing an array of domains including Vision, Audio, Agent, Robotics, Fundamental Sciences such as Mathematics, and Ominous.",
